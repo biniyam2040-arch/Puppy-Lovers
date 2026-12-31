@@ -1,0 +1,68 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+.blueground {
+    background-color: #195774;
+    text-align: center;
+     color: white;
+}
+
+h1 {
+    padding-top: 24px;
+    padding-bottom: 20px;
+}
+.firstpuppies,
+ .twopupies {
+
+width: 80%;
+margin: 20px auto;
+max-width: 500px;
+} 
+ .firstpuppies >*,
+ .twopupies >* {
+    margin-bottom: 50px;
+}
+.puppymissing {
+    display: none;
+}
+.morepuppies {
+text-align: center;
+margin-top: 50px;
+margin-bottom: 50px;
+font-size: 40px;
+}
+footer {
+    padding: 40px 0;
+    font-size: 45px;
+    margin-top: 32px;
+}
+    @media (min-width: 768px) {
+.firstpuppies,
+ .twopupies {
+    display: flex;
+    gap: 2rem;
+     max-width: 960px;
+   
+ }
+.puppymissing  {
+    display: flex;
+    background-color: red;
+    font-size: 50px;
+    text-align: center;
+    align-items: center;
+}
+.firstpuppies >*,
+ .twopupies >*{
+    flex: 1;
+ }
+}
+        
+
+    
